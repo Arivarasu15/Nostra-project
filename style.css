@@ -1,0 +1,92 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    margin: 0;
+}
+
+.slider{
+    display: flex;
+    width: 1520px;
+    max-width: 100vw;
+    height: 700px;
+    margin-left: 0;
+    position: relative;
+    overflow: hidden;
+    
+}
+
+.items{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    display: flex;
+    width:max-content;                                                              
+}
+
+.items img{
+    width: 1520px;
+    height: 700px;
+    max-width: 100vw;
+    object-fit: cover;
+}
+
+.buttons{
+    position:absolute;
+    top: 45%;
+    left: 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%
+}
+
+#prev{
+    font-size: 100px;
+    color: white;
+}
+
+#next{
+    font-size: 100px;
+    color: white;
+}
+
+.buttons h1{
+    /* font-size: 70px; */
+    color: white;
+}
+
+.btn{
+    position: absolute;
+    top: 63%;
+    text-align: center;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center; */
+    left: 45%;
+    
+}
+
+.btn p{
+    font-size: 20px;
+    color: white;
+}
+
+.btn button{
+    border: solid black 1px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+
+@media (max-width: 480px) {
+  .btn {
+    left: 31%;
+  }
+}
